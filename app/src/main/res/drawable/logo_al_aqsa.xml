@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Glowing Background Aura -->
+    <path
+        android:fillColor="#15FFD700"
+        android:pathData="M100,10 A90,90 0 1,1 99.9,10 Z" />
+
+    <!-- Palestinian Flag in background (Waving elegantly) -->
+    <!-- Black Stripe -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,50 C70,42 100,58 130,50 C150,45 162,47 170,50 L170,82 C162,80 150,78 130,82 C100,90 70,74 30,82 Z" />
+        
+    <!-- White Stripe -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,82 C70,74 100,90 130,82 C150,78 162,80 170,82 L170,114 C162,112 150,110 130,114 C100,122 70,106 30,114 Z" />
+        
+    <!-- Green Stripe -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M30,114 C70,106 100,122 130,114 C150,110 162,112 170,114 L170,146 C162,144 150,142 130,146 C100,154 70,138 30,146 Z" />
+        
+    <!-- Red Triangle on the Left -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M30,50 L95,98 L30,146 Z" />
+
+    <!-- Golden decorative wave frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3"
+        android:pathData="M30,50 C70,42 100,58 130,50 C150,45 162,47 170,50 L170,146 C162,144 150,142 130,146 C100,154 70,138 30,146 Z" />
+
+    <!-- Dome of the Rock (Centered and beautifully detailed) -->
+    <!-- Base Walls (Octagonal / Golden Stone) -->
+    <path
+        android:fillColor="#E0C068"
+        android:strokeColor="#8C6B23"
+        android:strokeWidth="1.0"
+        android:pathData="M65,140 L135,140 L128,122 L72,122 Z" />
+        
+    <!-- Base Arches and Pillars -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M73,140 L76,140 L76,130 L73,130 Z M81,140 L84,140 L84,130 L81,130 Z M89,140 L92,140 L92,130 L89,130 Z M97,140 L100,140 L100,130 L97,130 Z M105,140 L108,140 L108,130 L105,130 Z M113,140 L116,140 L116,130 L113,130 Z M121,140 L124,140 L124,130 L121,130 Z" />
+
+    <!-- Upper Octagon (Blue Ceramic Tiles) -->
+    <path
+        android:fillColor="#0D47A1"
+        android:strokeColor="#0A2F66"
+        android:strokeWidth="1.0"
+        android:pathData="M72,122 L128,122 L122,102 L78,102 Z" />
+        
+    <!-- Windows in the Blue drum -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M81,114 L84,114 L84,107 L81,107 Z M89,114 L92,114 L92,107 L89,107 Z M97,114 L100,114 L100,107 L97,107 Z M105,114 L108,114 L108,107 L105,107 Z M113,114 L116,114 L116,107 L113,107 Z M121,114 L124,114 L124,107 L121,107 Z" />
+
+    <!-- Transition Ring (Golden Collar) -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M76,102 L124,102 L124,98 L76,98 Z" />
+
+    <!-- Dome of the Rock (Magnificent Golden Dome) -->
+    <path
+        android:fillColor="#FFD700"
+        android:strokeColor="#B29600"
+        android:strokeWidth="1.0"
+        android:pathData="M77,98 A23,23 0 0,1 123,98 Z" />
+
+    <!-- Crescent Pole / Spire -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M99,75 L101,75 L101,65 L99,65 Z" />
+        
+    <!-- Golden Crescent Moon -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M100,65 A4,4 0 1,1 101.5,58 A3.2,3.2 0 1,0 100,65" />
+
+    <!-- Outer Ornamental Stars / Calligraphy Elements -->
+    <!-- Beautiful luxury outer frame circle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2.5"
+        android:pathData="M100,15 A85,85 0 1,1 99.9,15 Z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.0"
+        android:strokeLineJoin="round"
+        android:pathData="M100,19 A81,81 0 1,1 99.9,19 Z" />
+
+    <!-- Micro golden stars for premium accentuation -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M45,45 L47.5,47.5 L45,50 L42.5,47.5 Z M155,45 L157.5,47.5 L155,50 L152.5,47.5 Z" />
+</vector>
